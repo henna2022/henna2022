@@ -1,18 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="270" height="330" viewBox="0 0 270 330" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="276" height="252" viewBox="0 0 276 252" role="img" aria-labelledby="title">
   <title id="title">raim-en · 외국인 관람객이 이메일로 해설 투어를 예약하는 사이트 · 과학관 공식 예약 창구 · 2026.10~</title>
-  <defs><linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7294FF"/><stop offset=".65" stop-color="#3C66FF"/><stop offset="1" stop-color="#2950DB"/></linearGradient></defs>
-  
+  <rect x="3" y="3" width="270" height="246" rx="12" fill="#1B2026"/>
+  <g transform="translate(-42.144 -14.338) scale(1.52476)" stroke="#C0CBD3" stroke-width="1.00672" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42.56,64.54 L84.88,82.48 L108.80,72.34 L66.48,54.40 Z" fill="#39434B"/>
+    <path d="M84.88,82.48 L108.80,72.34 L96.80,43.59 Z" fill="#39434B"/>
+    <path d="M42.56,64.54 L84.88,82.48 L96.80,43.59 L54.48,25.65 Z" fill="#1B2026"/>
+    <path d="M51.83,34.29 L94.15,52.23" fill="none"/>
+    <path d="M65.56,29.07 L63.72,24.21 L60.04,25.77 L60.52,33.09" fill="none"/>
+    <path d="M79.36,34.92 L77.52,30.06 L73.84,31.62 L74.32,38.94" fill="none"/>
+    <path d="M93.16,40.77 L91.32,35.91 L87.64,37.47 L88.12,44.79" fill="none"/>
+    <path d="M50.99,60.79 L57.43,63.52 L59.08,58.12 L52.64,55.39 Z" fill="#1B2026"/>
+    <path d="M54.30,49.98 L60.74,52.71 L62.40,47.31 L55.96,44.58 Z" fill="#1B2026"/>
+    <path d="M62.03,65.47 L68.47,68.20 L70.12,62.80 L63.68,60.07 Z" fill="#1B2026"/>
+    <path d="M65.34,54.66 L71.78,57.39 L73.44,51.99 L67.00,49.26 Z" fill="#39434B"/>
+    <path d="M73.07,70.15 L79.51,72.88 L81.16,67.48 L74.72,64.75 Z" fill="#1B2026"/>
+    <path d="M76.38,59.34 L82.82,62.07 L84.48,56.67 L78.04,53.94 Z" fill="#1B2026"/>
+  </g>
+  <path d="M245 33 L254 24 M246 24 H254 V32" fill="none" stroke="#A6B1BA" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
   <g font-family="&quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Noto Sans KR&quot;, &quot;Malgun Gothic&quot;, sans-serif">
-    <rect x="1" y="1" width="268" height="328" rx="22" fill="#162238" stroke="#31415B"/><rect x="15" y="15" width="240" height="130" rx="15" fill="#111C30"/>
-    <rect x="66" y="37" width="138" height="91" rx="14" fill="#223454" stroke="#31415B" stroke-width="1.5"/>
-    <rect x="74" y="62" width="122" height="58" rx="8" fill="#162238"/>
-    <path d="M66 60 H204" stroke="#31415B" stroke-width="1.5"/>
-    <path d="M94 31 V46 M176 31 V46" stroke="#B1BFD5" stroke-width="3" stroke-linecap="round"/>
-    <rect x="86" y="73" width="15" height="12" rx="4" fill="#3C66FF"/><rect x="112" y="73" width="15" height="12" rx="4" fill="#3C66FF"/>
-    <rect x="86" y="96" width="15" height="12" rx="4" fill="#223454"/><rect x="112" y="96" width="15" height="12" rx="4" fill="#223454"/>
-    <circle cx="163" cy="92" r="22" fill="#3C66FF"/>
-    <path d="M152 92 L160 100 L175 83" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    <path d="M39 62 H49 M44 57 V67 M224 101 H234 M229 96 V106" stroke="#D99C7B" stroke-width="2" stroke-linecap="round"/>
-    <text x="22" y="179" font-size="22" font-weight="700" fill="#F0F4FF" >raim-en</text><text font-size="16" font-weight="400" fill="#B1BFD5"><tspan x="22" y="210">외국인 관람객이 이메일로</tspan><tspan x="22" y="235">해설 투어를 예약하는 사이트</tspan></text><path d="M22 275 H248" stroke="#31415B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" /><circle cx="27" cy="301" r="3.5" fill="#B1BFD5"/><text x="39" y="307" font-size="14" font-weight="400" fill="#F0F4FF" >과학관 공식 예약 창구 · 2026.10~</text><path d="M232 171 H244 V183 M234 181 L244 171" stroke="#B1BFD5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="22" y="145" font-size="19" font-weight="600" fill="#F0F2F4">raim-en</text>
+    <text x="22" y="173" font-size="15" font-weight="400" fill="#CDD2D7"><tspan x="22" y="173">외국인 관람객이 이메일로</tspan><tspan x="22" y="195">해설 투어를 예약하는 사이트</tspan></text>
+    <text x="22" y="228" font-size="13" font-weight="400" fill="#A5AFB8">과학관 공식 예약 창구 · 2026.10~</text>
   </g>
 </svg>

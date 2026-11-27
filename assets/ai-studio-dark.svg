@@ -1,8 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="270" height="330" viewBox="0 0 270 330" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="276" height="252" viewBox="0 0 276 252" role="img" aria-labelledby="title">
   <title id="title">raim-ai-studio · 언어 AI가 배우는 방식을 다룬 태블릿 미니게임 5종 · 과학관 운영 2026.6~10</title>
-  <defs><linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7294FF"/><stop offset=".65" stop-color="#3C66FF"/><stop offset="1" stop-color="#2950DB"/></linearGradient></defs>
-  
+  <rect x="3" y="3" width="270" height="246" rx="12" fill="#1B2026"/>
+  <g transform="translate(-16.572 -18.568) scale(1.24753)" stroke="#C0CBD3" stroke-width="1.23043" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M31.52,66.88 L79.36,87.16 L79.36,84.34 L31.52,64.06 Z" fill="#39434B"/>
+    <path d="M112.48,73.12 L79.36,87.16 L79.36,84.34 L112.48,70.30 Z" fill="#39434B"/>
+    <path d="M64.64,50.02 L112.48,70.30 L79.36,84.34 L31.52,64.06 Z" fill="#1B2026"/>
+    <path d="M64.64,52.36 L102.36,68.35 L74.76,80.05 L37.04,64.06 Z" fill="#39434B"/>
+    <path d="M93.62,76.35 L93.22,76.48 L92.75,76.56 L92.24,76.59 L91.73,76.56 L91.26,76.48 L90.86,76.35 L90.55,76.17 L90.35,75.97 L90.29,75.76 L90.35,75.55 L90.55,75.35 L90.86,75.18 L91.26,75.04 L91.73,74.96 L92.24,74.93 L92.75,74.96 L93.22,75.04 L93.62,75.18 L93.93,75.35 L94.13,75.55 L94.19,75.76 L94.13,75.97 L93.93,76.17 Z" fill="#1B2026"/>
+    <path d="M65.56,55.87 L73.84,59.38 L65.56,62.89 L57.28,59.38 Z" fill="#1B2026"/>
+    <path d="M76.60,60.55 L84.88,64.06 L76.60,67.57 L68.32,64.06 Z" fill="#1B2026"/>
+    <path d="M87.64,65.23 L95.92,68.74 L87.64,72.25 L79.36,68.74 Z" fill="#1B2026"/>
+    <path d="M59.12,63.28 L67.40,66.79 L59.12,70.30 L50.84,66.79 Z" fill="#1B2026"/>
+    <path d="M70.16,67.96 L78.44,71.47 L70.16,74.98 L61.88,71.47 Z" fill="#1B2026"/>
+    <path d="M62.80,58.60 L67.40,60.55" fill="none"/>
+    <path d="M67.40,58.60 L62.80,60.55" fill="none"/>
+    <path d="M73.84,63.28 L73.84,64.84 L80.28,64.45" fill="none"/>
+    <path d="M84.88,67.96 L89.48,69.91" fill="none"/>
+    <path d="M56.36,66.01 L60.96,67.96" fill="none"/>
+    <path d="M66.48,71.08 L71.54,70.89 L71.08,73.03" fill="none"/>
+  </g>
+  <path d="M245 33 L254 24 M246 24 H254 V32" fill="none" stroke="#A6B1BA" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
   <g font-family="&quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Noto Sans KR&quot;, &quot;Malgun Gothic&quot;, sans-serif">
-    <rect x="1" y="1" width="268" height="328" rx="22" fill="#162238" stroke="#31415B"/><rect x="15" y="15" width="240" height="130" rx="15" fill="#111C30"/><rect x="53" y="34" width="164" height="94" rx="14" fill="#223454" stroke="#31415B"/><rect x="61" y="42" width="148" height="77" rx="8" fill="#162238"/><rect x="73" y="54" width="30" height="22" rx="7" fill="#3C66FF"/><rect x="116" y="54" width="30" height="22" rx="7" fill="#3C66FF"/><rect x="159" y="54" width="30" height="22" rx="7" fill="#3C66FF"/><rect x="95" y="88" width="30" height="22" rx="7" fill="#3C66FF"/><rect x="138" y="88" width="30" height="22" rx="7" fill="#3C66FF"/><path d="M81 65 H95 M88 59 V71 M124 65 L128 69 L137 59 M167 61 H181 M167 67 H177 M103 99 H117 M146 99 L151 94 L159 103" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" /><circle cx="135" cy="123" r="2" fill="#B1BFD5"/><path d="M32 70 Q26 83 35 96 M235 60 Q244 73 237 85" stroke="#D99C7B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" /><text x="22" y="179" font-size="22" font-weight="700" fill="#F0F4FF" >raim-ai-studio</text><text font-size="16" font-weight="400" fill="#B1BFD5"><tspan x="22" y="210">언어 AI가 배우는 방식을 다룬 </tspan><tspan x="22" y="235">태블릿 미니게임 5종</tspan></text><path d="M22 275 H248" stroke="#31415B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" /><circle cx="27" cy="301" r="3.5" fill="#B1BFD5"/><text x="39" y="307" font-size="14" font-weight="400" fill="#F0F4FF" >과학관 운영 2026.6~10</text><path d="M232 171 H244 V183 M234 181 L244 171" stroke="#B1BFD5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <text x="22" y="145" font-size="19" font-weight="600" fill="#F0F2F4">raim-ai-studio</text>
+    <text x="22" y="173" font-size="15" font-weight="400" fill="#CDD2D7"><tspan x="22" y="173">언어 AI가 배우는 방식을 다룬 </tspan><tspan x="22" y="195">태블릿 미니게임 5종</tspan></text>
+    <text x="22" y="228" font-size="13" font-weight="400" fill="#A5AFB8">과학관 운영 2026.6~10</text>
   </g>
 </svg>
