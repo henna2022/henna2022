@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="276" height="252" viewBox="0 0 276 252" role="img" aria-labelledby="title">
-  <title id="title">raim-flybrain · 초파리 뇌 연결체 모델로 만든 태블릿 체험 · 과학관 운영 중 2026.10~</title>
+  <title id="title">raim-flybrain · 초파리 뇌 연결체 모델로 만든 태블릿 체험 · 대학 수업에서 개발, 과학관 시연 2026.10~</title>
   <rect x="3" y="3" width="270" height="246" rx="12" fill="#F7F7F8"/>
   <g transform="translate(-59.406 -26.902) scale(1.77442)" stroke="#505E68" stroke-width="0.86507" stroke-linecap="round" stroke-linejoin="round">
     <path d="M54.52,46.15 L73.84,35.26" fill="none"/>
@@ -26,6 +26,6 @@
   <g font-family="&quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Noto Sans KR&quot;, &quot;Malgun Gothic&quot;, sans-serif">
     <text x="22" y="145" font-size="19" font-weight="600" fill="#20262C">raim-flybrain</text>
     <text x="22" y="173" font-size="15" font-weight="400" fill="#444C54"><tspan x="22" y="173">초파리 뇌 연결체 모델로 만든 </tspan><tspan x="22" y="195">태블릿 체험</tspan></text>
-    <text x="22" y="228" font-size="13" font-weight="400" fill="#58616B">과학관 운영 중 2026.10~</text>
+    <text x="22" y="228" font-size="13" font-weight="400" fill="#58616B">대학 수업에서 개발 · 과학관 시연 2026.10~</text>
   </g>
 </svg>

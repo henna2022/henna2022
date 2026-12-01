@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="276" height="252" viewBox="0 0 276 252" role="img" aria-labelledby="title">
-  <title id="title">doctor-green · ESP32 센서와 Supabase로 만든 스마트팜 모니터링·제어 · 개인 프로젝트</title>
+  <title id="title">doctor-green · ESP32 센서와 Supabase로 만든 스마트팜 모니터링·제어 · MAKENEW 3인 팀, 기획·개발 총괄</title>
   <rect x="3" y="3" width="270" height="246" rx="12" fill="#1B2026"/>
   <g transform="translate(-29.426 -14.080) scale(1.44451)" stroke="#C0CBD3" stroke-width="1.06265" stroke-linecap="round" stroke-linejoin="round">
     <path d="M36.12,69.31 L80.28,88.03 L80.28,85.21 L36.12,66.49 Z" fill="#39434B"/>
@@ -18,6 +18,6 @@
   <g font-family="&quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Noto Sans KR&quot;, &quot;Malgun Gothic&quot;, sans-serif">
     <text x="22" y="145" font-size="19" font-weight="600" fill="#F0F2F4">doctor-green</text>
     <text x="22" y="173" font-size="15" font-weight="400" fill="#CDD2D7"><tspan x="22" y="173">ESP32 센서와 Supabase로 </tspan><tspan x="22" y="195">만든 스마트팜 모니터링·제어</tspan></text>
-    <text x="22" y="228" font-size="13" font-weight="400" fill="#A5AFB8">개인 프로젝트</text>
+    <text x="22" y="228" font-size="13" font-weight="400" fill="#A5AFB8">MAKENEW 3인 팀 · 기획·개발 총괄</text>
   </g>
 </svg>

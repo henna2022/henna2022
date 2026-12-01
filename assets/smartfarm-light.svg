@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="276" height="252" viewBox="0 0 276 252" role="img" aria-labelledby="title">
-  <title id="title">smartfarm-lab · AI 모델을 직접 학습시키고 실물 보드를 움직이는 고교 수업 · 양평교육청 위탁 · 2026.10 수업</title>
+  <title id="title">smartfarm-lab · AI 모델을 직접 학습시키고 실물 보드를 움직이는 고교 수업 · 과학관 교육 프로그램에서 활용 · 2026.10 수업</title>
   <rect x="3" y="3" width="270" height="246" rx="12" fill="#F7F7F8"/>
   <g transform="translate(-28.088 -14.654) scale(1.40747)" stroke="#505E68" stroke-width="1.09061" stroke-linecap="round" stroke-linejoin="round">
     <path d="M36.12,70.87 L76.60,88.03 L76.60,74.87 L36.12,57.71 Z" fill="#DFE4E7"/>
@@ -19,6 +19,6 @@
   <g font-family="&quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Noto Sans KR&quot;, &quot;Malgun Gothic&quot;, sans-serif">
     <text x="22" y="145" font-size="19" font-weight="600" fill="#20262C">smartfarm-lab</text>
     <text x="22" y="173" font-size="15" font-weight="400" fill="#444C54"><tspan x="22" y="173">AI 모델을 직접 학습시키고</tspan><tspan x="22" y="195">실물 보드를 움직이는 고교 수업</tspan></text>
-    <text x="22" y="228" font-size="13" font-weight="400" fill="#58616B">양평교육청 위탁 · 2026.10 수업</text>
+    <text x="22" y="228" font-size="13" font-weight="400" fill="#58616B">과학관 교육 프로그램에서 활용 · 2026.10</text>
   </g>
 </svg>
